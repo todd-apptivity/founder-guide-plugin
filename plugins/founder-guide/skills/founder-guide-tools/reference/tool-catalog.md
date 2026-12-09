@@ -77,6 +77,7 @@ The plan itself: dimensions, entities, documents.
 |------|-----------|-----------------|
 | `list_goals` | `state?` | The founder's goals (`active`/`complete`/`archived`): id, title, measure type, due date, target vs current. |
 | `get_goal` | `goal_id` | One goal with its tasks and derived progress — progress percent, label, target/current. |
+| `list_tasks` | `status?`, `parent_type?`, `parent_id?`, `limit?` | Tasks by status and owner. Defaults to open (`to_do`, `doing`). `parent_type: "none"` = tasks no goal, project, opportunity, round, or record owns — the only way to reach them. Returns summaries plus `total` and `truncated`; `get_task` for full content. |
 | `get_task` | `task_id` | One task in full: markdown content (steps, checklists, templates), status, effort, due date, related sections, reasoning, `goalId`, reflection data. |
 
 ## `Read journey`
